@@ -1,0 +1,10 @@
+{
+  "id": "t4rth789",
+  "title": "Aiwa page",
+  "brief": "The page of the profile: the visitor's application takes it from the repository.",
+  "minutes": 10,
+  "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA8hgA66yEk7fT5StksdVB8Ia2bc6pq28OZ4Fpf7DQ+WXT1dcN6YRie9DqRHaN+bRZvnBCwv9UjuuPd5sortLL3NMnfPvkknGrAiH78TmTWaH8Fs0guGS4E6PswDlQOl2jtpeeHnjLfQjSUO\/KiH9J26Ibqtzfp5pV0Mwx6GdgDHa712eKNZ+8AcwQl81I54JygsOe4z+\/bSdNs\/kQ5FlRFbtbldKZEUod3fuh01VXWHWkcHpuaCNib5BCTweW7O9dqI6EtWKCdOObY7VzwoVmjSMXEQjBfnCbk0PYxOb+5gw+eLcvylyUEF3EMa8GIZsm6nxdJR0WycNSgdnB0FatWQIDAQAB",
+  "retentionDays": 180,
+  "record": true,
+  "createdAt": 1796570497
+}
