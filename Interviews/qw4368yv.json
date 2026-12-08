@@ -5,6 +5,6 @@
   "minutes": 10,
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzVQd\/PmhtoRiVUtuGmNcRX2ayqcM+KGHh0XOQup9VNRYFeYrLBxapoLR\/HIO6hiF3ztie7rNFya0n5bw+bTdYrL3nG0HK8HHVmR7a4veFh4Pq\/raCiJD\/g6PcBXIVwlFvyAhEIc+7doncb1c2gAB9\/yu+8icPcACXf+DahIdvpBuBZ47FfMrERI2JQg8v9a+rDFdXpXowx4fviRCnUyIJzLSdZV+tFwPtd4oKI0MLyJTuDe72gos8v9a0LsrwNfhE0fbVX4Lktb5FP3gA8s3XEP93QtEm7z6QquLXiFxEUHw2s5IPcQdQcJWwIx2k2ea00S5HwFnIXp8Fo3oQnEarwIDAQAB",
   "retentionDays": 180,
-  "record": false,
+  "record": true,
   "createdAt": 1796584119
 }
